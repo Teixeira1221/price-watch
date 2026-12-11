@@ -1,0 +1,23 @@
+# Copy this file to products.yaml and add the products you want to follow.
+#
+#   name          - any label you like
+#   url           - the product page
+#   target_price  - (optional) alert when the price is at or below this value
+#   drop_percent  - (optional) alert when the price drops this % since the last check
+#   selector      - (optional) CSS selector for the price; only needed when the site
+#                   has no structured data (most shops do, so try without it first)
+
+settings:
+  timeout: 20
+
+products:
+  - name: "A Light in the Attic (demo)"
+    url: "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+    selector: "p.price_color"
+    target_price: 50
+    drop_percent: 5
+
+  - name: "Tipping the Velvet (demo)"
+    url: "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+    selector: "p.price_color"
+    drop_percent: 10
